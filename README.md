@@ -130,7 +130,7 @@ make app     # build the macOS app
 
 ## Related
 
-- [topframe](https://github.com/samckaplan/topframe) — the rule-based humanizer,
+- [ai-humanizer](https://github.com/samckaplan/ai-humanizer) — the rule-based humanizer,
   now a separate project. Detection and rewriting are deliberately not coupled.
 
 ## Contributors
