@@ -1,0 +1,8 @@
+#!/bin/sh
+# Run topframe-detect from a checkout, from any directory, without installing.
+#
+#   ./bin/topframe-detect serve
+#   ./bin/topframe-detect detect draft.txt
+set -e
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+PYTHONPATH="$ROOT${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m topframe_detect "$@"
